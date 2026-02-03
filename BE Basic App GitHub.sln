@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BE Basic App GitHub", "BE Basic App GitHub\BE Basic App GitHub.csproj", "{D2021AE8-43DB-45E9-B1C0-47D9C706D467}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BE_Basic_App_Core.Tests", "BE_Basic_App_Core.Tests\BE_Basic_App_Core.Tests.csproj", "{46479FBA-70E6-4ADD-BE12-26471CE0DB3A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2021AE8-43DB-45E9-B1C0-47D9C706D467}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2021AE8-43DB-45E9-B1C0-47D9C706D467}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2021AE8-43DB-45E9-B1C0-47D9C706D467}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2021AE8-43DB-45E9-B1C0-47D9C706D467}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46479FBA-70E6-4ADD-BE12-26471CE0DB3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46479FBA-70E6-4ADD-BE12-26471CE0DB3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46479FBA-70E6-4ADD-BE12-26471CE0DB3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46479FBA-70E6-4ADD-BE12-26471CE0DB3A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E56E193-5782-4D70-93DD-4994A3D39CA8}
+	EndGlobalSection
+EndGlobal
